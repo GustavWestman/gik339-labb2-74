@@ -13,8 +13,8 @@ function eventlyssnaren(e) {
 contentInput.addEventListener("input", eventlyssnaren);
 
 function change(e) {
-  body.style.backgroundColor = colorInput.value;
-  console.log("Background color changed");
+  resultBox.style.backgroundColor = colorInput.value;
+  console.log("Resultbox color changed");
 }
 
 checkbox.addEventListener("change", change);
